@@ -89,7 +89,7 @@ jobs:
           git restore --source="$TAG" --worktree -- . ':(exclude)content'
           echo "コードは $TAG、content/ は $(git rev-parse --short HEAD)"
       # 公開するものを作るので、キャッシュは使わない(汚されたキャッシュから入り込まれないように)
-      - uses: jdx/mise-action@8418fedb1110381a0d3ba51a7a415d7c1b884550 # v5.2.2
+      - uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
           install_args: node pnpm rust github:wasm-bindgen/wasm-bindgen
           cache: false
